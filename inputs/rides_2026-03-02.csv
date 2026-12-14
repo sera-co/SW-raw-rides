@@ -1,0 +1,7 @@
+ride_id,started_at,ended_at,start_station_name,member_casual
+R-1040,2026-03-02 07:58:10,2026-03-02 08:11:42,Grove St PATH,member
+R-1041,2026-03-02 08:03:55,2026-03-02 08:20:01,Hamilton Park,casual
+R-1042,2026-03-02 08:15:30,2026-03-02 08:31:12,Newport PATH,member
+R-1043,2026-03-02 08:40:02,2026-03-02 09:02:48,St. Peter's University,casual
+R-1044,2026-03-02 09:12:19,2026-03-02 09:25:33,Hamilton Park,member
+R-1042,2026-03-02 08:15:30,2026-03-02 08:47:05,Newport PATH,member

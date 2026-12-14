@@ -1,0 +1,12 @@
+{
+  "last_updated": 1772442000,
+  "ttl": 60,
+  "data": {
+    "stations": [
+      {"station_id": "JC005", "num_bikes_available": 7, "num_docks_available": 12, "is_renting": 1},
+      {"station_id": "JC009", "num_bikes_available": 0, "num_docks_available": 19, "is_renting": 1},
+      {"station_id": "HB101", "num_bikes_available": 11, "num_docks_available": 4, "is_renting": 1},
+      {"station_id": "JC034", "num_bikes_available": 3, "num_docks_available": 16, "is_renting": 0}
+    ]
+  }
+}
